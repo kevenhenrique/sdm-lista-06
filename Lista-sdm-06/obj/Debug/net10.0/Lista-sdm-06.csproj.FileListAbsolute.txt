@@ -1,0 +1,14 @@
+C:\Users\keven\Documents\4 semestre faculdade\una-sdm-lista-06\Lista-sdm-06\bin\Debug\net10.0\Lista-sdm-06.exe
+C:\Users\keven\Documents\4 semestre faculdade\una-sdm-lista-06\Lista-sdm-06\bin\Debug\net10.0\Lista-sdm-06.deps.json
+C:\Users\keven\Documents\4 semestre faculdade\una-sdm-lista-06\Lista-sdm-06\bin\Debug\net10.0\Lista-sdm-06.runtimeconfig.json
+C:\Users\keven\Documents\4 semestre faculdade\una-sdm-lista-06\Lista-sdm-06\bin\Debug\net10.0\Lista-sdm-06.dll
+C:\Users\keven\Documents\4 semestre faculdade\una-sdm-lista-06\Lista-sdm-06\bin\Debug\net10.0\Lista-sdm-06.pdb
+C:\Users\keven\Documents\4 semestre faculdade\una-sdm-lista-06\Lista-sdm-06\obj\Debug\net10.0\Lista-sdm-06.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\keven\Documents\4 semestre faculdade\una-sdm-lista-06\Lista-sdm-06\obj\Debug\net10.0\Lista-sdm-06.AssemblyInfoInputs.cache
+C:\Users\keven\Documents\4 semestre faculdade\una-sdm-lista-06\Lista-sdm-06\obj\Debug\net10.0\Lista-sdm-06.AssemblyInfo.cs
+C:\Users\keven\Documents\4 semestre faculdade\una-sdm-lista-06\Lista-sdm-06\obj\Debug\net10.0\Lista-sdm-06.csproj.CoreCompileInputs.cache
+C:\Users\keven\Documents\4 semestre faculdade\una-sdm-lista-06\Lista-sdm-06\obj\Debug\net10.0\Lista-sdm-06.dll
+C:\Users\keven\Documents\4 semestre faculdade\una-sdm-lista-06\Lista-sdm-06\obj\Debug\net10.0\refint\Lista-sdm-06.dll
+C:\Users\keven\Documents\4 semestre faculdade\una-sdm-lista-06\Lista-sdm-06\obj\Debug\net10.0\Lista-sdm-06.pdb
+C:\Users\keven\Documents\4 semestre faculdade\una-sdm-lista-06\Lista-sdm-06\obj\Debug\net10.0\Lista-sdm-06.genruntimeconfig.cache
+C:\Users\keven\Documents\4 semestre faculdade\una-sdm-lista-06\Lista-sdm-06\obj\Debug\net10.0\ref\Lista-sdm-06.dll
